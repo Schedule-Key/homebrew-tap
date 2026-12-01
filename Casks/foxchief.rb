@@ -1,6 +1,6 @@
 cask "foxchief" do
-  version "0.2.30,80"
-  sha256 "3bbc01b8900ae4c901d013cfb357d96bd700e4da415b87ce22d022c17f3ffe2c"
+  version "0.2.31,82"
+  sha256 "d5aafe05b1d378300543b3aa7ef52b8a25757e1163fb9643e1a88c265e2af3f3"
 
   url "https://download.foxchief.com/mac/#{version.csv.first}/#{version.csv.second}/FoxChief-#{version.csv.first}.dmg"
   name "FoxChief"
